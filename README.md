@@ -997,6 +997,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1934-confirmation-rate](https://github.com/BimalSinha59/Leetcode-Submissions/tree/main/1934-confirmation-rate/) | Medium |
 | [1978-employees-whose-manager-left-the-company](https://github.com/BimalSinha59/Leetcode-Submissions/tree/main/1978-employees-whose-manager-left-the-company/) | Easy |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/BimalSinha59/Leetcode-Submissions/tree/main/2356-number-of-unique-subjects-taught-by-each-teacher/) | Easy |
+| [3421-find-students-who-improved](https://github.com/BimalSinha59/Leetcode-Submissions/tree/main/3421-find-students-who-improved/) | Medium |
 ## Biconnected Component
 | Problem Name | Difficulty |
 | ------- | ------- |
