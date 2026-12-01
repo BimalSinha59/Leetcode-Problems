@@ -2,28 +2,19 @@ class Solution {
 public:
     int maxProduct(vector<int>& nums) {
         int n = nums.size();
-        double ans = INT_MIN;
-        double pdt =1;
-
-        for(int i=0; i<n; i++){
-             pdt = pdt*nums[i];
-             ans = max(ans, pdt);
-             if(pdt==0){
-                 pdt=1;
-             }
-         } 
-
-          pdt =1;
-
-        for(int i=n-1; i>=0; i--){
-             pdt = pdt*nums[i];
-             ans = max(ans, pdt);
-             if(pdt==0){
-                 pdt=1;
-             }
-         } 
-
-    
-     return ans;   
+        int largestProduct = INT_MIN;
+        int prefProduct = 1, suffProduct = 1;
+        for (int i = 0; i < n; i++) {
+            prefProduct *= nums[i];
+            suffProduct *= nums[n - i - 1];
+            largestProduct = max(largestProduct, max(prefProduct, suffProduct));
+            if (prefProduct == 0) {
+                prefProduct = 1;
+            }
+            if (suffProduct == 0) {
+                suffProduct = 1;
+            }
+        }
+        return largestProduct;
     }
 };
