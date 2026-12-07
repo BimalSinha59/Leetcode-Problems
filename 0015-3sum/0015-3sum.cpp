@@ -4,7 +4,7 @@ public:
         int n = nums.size();
         sort(nums.begin(), nums.end());
         vector<vector<int>> triplets;
-        for (int i = 0; i < n; i++) {
+        for (int i = 0; i < n - 2; i++) {
             if (i - 1 >= 0 && nums[i] == nums[i - 1]) {
                 continue;
             }
