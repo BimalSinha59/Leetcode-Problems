@@ -1055,4 +1055,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0907-sum-of-subarray-minimums](https://github.com/BimalSinha59/Leetcode-Submissions/tree/main/0907-sum-of-subarray-minimums/) | Medium |
+## Knapsack Problem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0518-coin-change-ii](https://github.com/BimalSinha59/Leetcode-Submissions/tree/main/0518-coin-change-ii/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0518-coin-change-ii](https://github.com/BimalSinha59/Leetcode-Submissions/tree/main/0518-coin-change-ii/) | Medium |
 <!---LeetCode Topics End-->
