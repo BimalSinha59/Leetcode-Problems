@@ -1,6 +1,7 @@
 class Solution {
 public:
-    int no_of_combinations(int idx, int amount, vector<int>& coins, vector<vector<int>>& dp) {
+    int no_of_combinations(int idx, int amount, vector<int>& coins,
+                           vector<vector<int>>& dp) {
         if (idx == 0) {
             return amount % coins[0] == 0;
         }
