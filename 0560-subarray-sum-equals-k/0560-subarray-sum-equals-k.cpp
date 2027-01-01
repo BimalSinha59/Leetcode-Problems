@@ -1,18 +1,18 @@
 class Solution {
 public:
     int subarraySum(vector<int>& nums, int k) {
-        int countSubArrays = 0;
-        unordered_map<int, int> prefSumFreq;
+        unordered_map<int, int> prefixCount;
         int prefSum = 0;
-        prefSumFreq[0] = 1;
-        for (int& num : nums) {
+        int result = 0;
+        prefixCount[0] = 1;
+        for (int num : nums) {
             prefSum += num;
-            int needToRemove = prefSum - k;
-            if (prefSumFreq.count(needToRemove)) {
-                countSubArrays += prefSumFreq[needToRemove];
+            int neededSum = prefSum - k;
+            if (prefixCount.find(neededSum) != prefixCount.end()) {
+                result += prefixCount[neededSum];
             }
-            prefSumFreq[prefSum]++;
+            prefixCount[prefSum]++;
         }
-        return countSubArrays;
+        return result;
     }
 };
